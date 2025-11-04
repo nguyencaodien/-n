@@ -1,0 +1,600 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|c:\\users\\user\\source\\repos\\quiz_demo_1\\quiz_demo_1\\adminform\\adminusermanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\adminform\\adminusermanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\adminform\\adminusermanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\adminform\\adminusermanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\class\\listuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\class\\listuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\systemform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\systemform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\adminform\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\adminform\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\class\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\class\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\adminform\\adminhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\adminform\\adminhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\adminform\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\adminform\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\adminform\\adminhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\adminform\\adminhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentlistexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentlistexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentlistexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentlistexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\listexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\listexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentlistexamtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentlistexamtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentlistexamtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentlistexamtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\class\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\class\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\class\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\class\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentexamhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentexamhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studenthome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studenthome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teachertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teachertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\oneclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\oneclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\listoneclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\listoneclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\teacherformmanage\\teacherexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\teacherformmanage\\teacherexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentexamhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentexamhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studenthome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studenthome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|C:\\Users\\User\\source\\repos\\Quiz_demo_1\\quiz_demo_1\\studentform\\studentteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{651324F4-3A74-47EA-AEC9-5D7191054B20}|Quiz_demo_1\\Quiz_demo_1.csproj|solutionrelative:quiz_demo_1\\studentform\\studentteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\AdminForm\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminForm.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\AdminForm\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:48:44.586Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminUserManage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminUserManage.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\AdminForm\\AdminUserManage.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminUserManage.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\AdminForm\\AdminUserManage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:40:33.68Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminUserManage.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminUserManage.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\AdminForm\\AdminUserManage.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminUserManage.cs",
+              "RelativeToolTip": "Quiz_demo_1\\AdminForm\\AdminUserManage.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwE4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:51:28.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\ListUser.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\Class\\ListUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\ListUser.cs",
+              "RelativeToolTip": "Quiz_demo_1\\Class\\ListUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:44:28.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\SystemForm\\Login.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\SystemForm\\Login.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\SystemForm\\Login.cs",
+              "RelativeToolTip": "Quiz_demo_1\\SystemForm\\Login.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:08:53.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\User.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\Class\\User.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\User.cs",
+              "RelativeToolTip": "Quiz_demo_1\\Class\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:46:18.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminHome.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminHome.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\AdminForm\\AdminHome.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminHome.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\AdminForm\\AdminHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:40:06.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\AdminForm\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminForm.cs",
+              "RelativeToolTip": "Quiz_demo_1\\AdminForm\\AdminForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:31:48.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminHome.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminHome.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\AdminForm\\AdminHome.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\AdminForm\\AdminHome.cs",
+              "RelativeToolTip": "Quiz_demo_1\\AdminForm\\AdminHome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:40:14.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentForm.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentForm.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:21:48.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentListExam.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExam.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentListExam.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExam.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentListExam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:03:16.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ListExam.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\ListExam.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\ListExam.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\ListExam.cs",
+              "RelativeToolTip": "Quiz_demo_1\\ListExam.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T15:59:16.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentListExam.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExam.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentListExam.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExam.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentListExam.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:59:37.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentListExamTest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExamTest.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentListExamTest.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExamTest.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentListExamTest.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAQwE8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:55:55.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentListExamTest.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExamTest.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentListExamTest.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentListExamTest.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentListExamTest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T05:48:18.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\Exam.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\Class\\Exam.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\Exam.cs",
+              "RelativeToolTip": "Quiz_demo_1\\Class\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:35:57.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\Question.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\Class\\Question.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\Class\\Question.cs",
+              "RelativeToolTip": "Quiz_demo_1\\Class\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:35:25.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentForm.Designer.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentForm.Designer.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:28:10.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\DataHelper.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\DataHelper.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\DataHelper.cs",
+              "RelativeToolTip": "Quiz_demo_1\\DataHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:37:01.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentForm.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentForm.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:52:03.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentExamHistory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentExamHistory.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentExamHistory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentExamHistory.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentExamHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:03:56.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StudentTeacher.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentTeacher.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentTeacher.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentTeacher.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentTeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:03:12.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentHome.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentHome.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentHome.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentHome.cs",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentHome.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:18:56.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TeacherExam.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:02:59.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TeacherForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherForm.cs",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:02:39.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TeacherHome.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherHome.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherHome.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherHome.cs",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherHome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:02:34.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TeacherClass.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T13:56:13.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TeacherStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherStatistics.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherStatistics.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherStatistics.cs",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherStatistics.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:02:23.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TeacherTest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherTest.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherTest.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherTest.cs",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:00:58.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ListOneClass.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\ListOneClass.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\ListOneClass.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\ListOneClass.cs",
+              "RelativeToolTip": "Quiz_demo_1\\ListOneClass.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:05:21.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OneClass.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\OneClass.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\OneClass.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\OneClass.cs",
+              "RelativeToolTip": "Quiz_demo_1\\OneClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:45:32.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TeacherClass.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherClass.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:58:54.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TeacherExam.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\TeacherFormManage\\TeacherExam.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:59:22.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "StudentExamHistory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentExamHistory.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentExamHistory.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentExamHistory.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentExamHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:59:59.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StudentHome.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentHome.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentHome.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentHome.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:57:51.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StudentTeacher.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentTeacher.cs",
+              "RelativeDocumentMoniker": "Quiz_demo_1\\StudentForm\\StudentTeacher.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Quiz_demo_1\\Quiz_demo_1\\StudentForm\\StudentTeacher.cs [Design]",
+              "RelativeToolTip": "Quiz_demo_1\\StudentForm\\StudentTeacher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:58:21.255Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
